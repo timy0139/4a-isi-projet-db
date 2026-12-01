@@ -14,4 +14,4 @@ La table closure_day correspond à la liste des jours de fermeture renseigné pa
 Lien vers le Frontend : https://github.com/timy0139/4a-isi-projet-front
 
 Lien vers le Backend : https://github.com/timy0139/4a-isi-projet-back
-
+<img width="2360" height="948" alt="image" src="https://github.com/user-attachments/assets/6f6dfd87-4c91-47ad-ab80-b5a8e8c862ea" />
